@@ -4,7 +4,6 @@
 # result = word[:index] + "*" + word[index + 1:]
 #
 # print(result)
-from operator import and_
 
 #2
 word = input("Введіть слово: ")
